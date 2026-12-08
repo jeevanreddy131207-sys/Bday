@@ -8,8 +8,8 @@ function show(n){
 i=(n+count)%count;
 frame.innerHTML='';
 var p=photos[i];
-if(p){var bg=document.createElement('div');bg.className='bg';bg.style.backgroundImage='url("photos/'+p.file+'")';frame.appendChild(bg);
-var im=new Image();im.alt=p.caption||('Memory '+(i+1));im.src='photos/'+p.file;frame.appendChild(im);}
+if(p){var bg=document.createElement('div');bg.className='bg';bg.style.backgroundImage='url("./'+p.file+'")';frame.appendChild(bg);
+var im=new Image();im.alt=p.caption||('Memory '+(i+1));im.src='./'+p.file;frame.appendChild(im);}
 else{frame.textContent='Add photos in config.js (Memory '+(i+1)+')';}
 cap.textContent=(p&&p.caption)||'';
 document.getElementById('count').textContent=(i+1)+' / '+count;

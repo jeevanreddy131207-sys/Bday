@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday!</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&family=Caveat:wght@500;700&family=Quicksand:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<nav class="themes" aria-label="Pick a look">
+<button data-t="fun" aria-pressed="true">Fun &amp; colorful</button>
+<button data-t="sweet" aria-pressed="false">Sweet &amp; emotional</button>
+<button data-t="elegant" aria-pressed="false">Elegant &amp; aesthetic</button>
+</nav>
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+<div id="float" aria-hidden="true"></div>
+<main id="app">
+<section class="gift">
+<h1><span class="n">Neelu</span>, there’s something for you</h1>
+<button class="box" id="open" aria-label="Open your gift"><span class="lid"></span><span class="base"></span><span class="rib"></span></button>
+<p class="hint">Tap the gift to open it</p>
+</section>
+<section id="reveal">
+<h1 style="font-family:var(--head);font-size:clamp(38px,11vw,68px);margin:10px 0 0;line-height:1">Happy Birthday, <span class="n">Neelu</span>!</h1>
+<h2>Our memories</h2>
+<div class="slides">
+<div class="frame" id="frame" aria-live="polite"></div>
+<p class="cap" id="cap"></p>
+<div class="ctrl"><button id="prev" aria-label="Previous photo">‹</button><span class="cap" id="count"></span><button id="next" aria-label="Next photo">›</button></div>
+</div>
+<h2>Best lines for the birthday star</h2>
+<div class="lines" id="lines"></div>
+<h2>Birthday quotes, certified funny</h2>
+<div class="note" style="text-align:center"><p id="quote" aria-live="polite">Tap the button for a quote made just for you.</p>
+<button class="again" id="joke" style="margin-top:6px">Make me laugh</button></div>
+<h2>A note for you</h2>
+<div class="note">
+<p><span class="n">Neelu</span>, you’re the person who makes ordinary days feel like celebrations.</p>
+<p>Thank you for every laugh, every secret kept, and every time you showed up without being asked. I’m so lucky to have you as my best friend.</p>
+<p>May this year bring you everything you deserve and a little extra. Today is all yours.</p>
+<p class="sign">With all my love</p>
+</div>
+<button class="again" id="again">More confetti</button>
+</section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
